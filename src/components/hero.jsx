@@ -18,14 +18,17 @@ function Hero() {
           HELLO, I'M
         </p>
 
-        <h1>
-          Anvith <span>BG</span>
-        </h1>
+       <h1>
+  Anvith <span>BG</span>
+</h1>
 
-        <h2>
-          AI/ML & Full Stack Developer
-        </h2>
+<p className="full-name">
+  Anvith Khanderoy B G
+</p>
 
+<h2>
+  AI/ML & Full Stack Developer
+</h2>
         <p className="hero-description">
           I build intelligent applications, data-driven systems
           and modern web experiences that solve real-world problems.

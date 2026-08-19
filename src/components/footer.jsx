@@ -1,14 +1,13 @@
 function Footer() {
-
   return (
     <footer className="footer">
 
       <div>
-        © 2026 ANVITH BG
+        © 2026 Anvith Khanderoy B G
       </div>
 
       <div>
-        Designed & Built with React
+        Data Science • AI/ML • Full Stack Development
       </div>
 
       <a href="#home">
